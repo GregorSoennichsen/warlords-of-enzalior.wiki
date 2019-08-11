@@ -24,3 +24,36 @@ If a participant ends his turn, the next participant is at turn. The order of pa
 If all participants have had a turn, then a round is finished. A round always starts with the first participant following their ordering.
 
 The initial setting is changed by the participants actions. By certain winning conditions, a participant can win the a play anytime. Optionally a maximum round count can be set, after which the winner is determined using the informations in the altered setting.
+
+## Map
+
+The player has access to a map during a play. The map has different modes:
+* geographical
+* political
+
+The player sees intially only a part of the map. The player may move and scale the map.
+
+The map has various elements in it:
+* cities
+* armies
+* fleets
+* land
+* water
+* streets
+* waterways
+
+Cities, armies and fleets can be selected by the player, such that corresponding informations are displayed.
+
+# Geographical Map
+
+This map mode shows in addition:
+* the type of country (desert, swamp, mountains, forest, plain, ice)
+* geographical names
+
+# Political Map
+
+This map mode shows in addition:
+* the borders of the folk settlements
+* the regions in the world
+
+
