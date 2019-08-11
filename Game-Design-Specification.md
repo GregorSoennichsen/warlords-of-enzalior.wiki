@@ -11,15 +11,13 @@ Each play starts upon a initial setting. This consist of a world map, folks livi
 In a play, the folks are chosen at start and controlled by participants. A participant may be the player, the AI or another player connected via network.
 
 In this game, a participant can do two kinds of actions:
-* relevant actions
+* relevant actions (in each turn, these are limited to max. three)
 * irrelevant actions
-* meta actions
+* meta actions (e.g. exit game)
 
 The game is structured in rounds and turns. A turn denotes, that exactly one participant may do now all kinds of actions. Participants, who are not at turn, may do only irrelevant and meta actions.
 
-During a turn, a participant may do at maximum three relevant actions. The participant may choose to end his turn at any time though.
-
-If a participant ends his turn, the next participant is at turn. The order of participants is randomly choosen.
+A participant at turn may choose to end his turn at any time. If a participant ends his turn, the next participant is at turn. The order of participants is randomly choosen.
 
 If all participants have had a turn, then a round is finished. A round always starts with the first participant following their ordering.
 
