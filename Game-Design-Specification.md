@@ -44,13 +44,13 @@ The map has various elements in it:
 
 Cities, armies and fleets can be selected by the player, such that corresponding informations are displayed.
 
-# Geographical Map
+### Geographical Map
 
 This map mode shows in addition:
 * the type of country (desert, swamp, mountains, forest, plain, ice)
 * geographical names
 
-# Political Map
+### Political Map
 
 This map mode shows in addition:
 * the borders of the folk settlements
