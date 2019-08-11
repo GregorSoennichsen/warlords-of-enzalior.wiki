@@ -21,7 +21,7 @@ A participant at turn may choose to end his turn at any time. If a participant e
 
 If all participants have had a turn, then a round is finished. A round always starts with the first participant following their ordering.
 
-The initial setting is changed by the participants actions. By certain winning conditions, a participant can win the a play anytime. Optionally a maximum round count can be set, after which the winner is determined using the informations in the altered setting.
+The initial setting is changed by the participants actions. By certain winning conditions, a participant can win the play anytime. Optionally a maximum round count can be set, after which the winner is determined using the informations in the altered setting.
 
 ## Map
 
